@@ -1,0 +1,222 @@
+.np-home-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* NPrep Daily Dose Entry Icon Card */
+.np-daily-dose-entry {
+  width: 100%;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  cursor: pointer;
+  background: linear-gradient(135deg, #f3efff 0%, #eef3ff 100%);
+  border: 1.5px solid rgba(109, 40, 217, 0.28);
+  transition: transform 0.1s ease;
+}
+
+.np-daily-dose-entry:active {
+  transform: scale(0.99);
+}
+
+.np-daily-dose-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6d28d9 0%, #2563eb 100%);
+  color: #ffffff;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(109, 40, 217, 0.28);
+}
+
+.np-daily-dose-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.np-daily-dose-top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 2px;
+}
+
+.np-daily-dose-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--np-navy);
+}
+
+.np-daily-dose-badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background-color: var(--np-primary-bright);
+  color: #ffffff;
+}
+
+.np-daily-dose-sub {
+  display: block;
+  font-size: 12px;
+  color: var(--np-text-secondary);
+}
+
+/* Existing NPrep Home Cards (Screenshot 204918.png) */
+.np-home-row-card {
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.np-home-row-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.np-home-row-icon.is-lavender {
+  background-color: #f3efff;
+}
+
+.np-home-row-icon.is-blue {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-radius: 999px;
+}
+
+.np-home-row-title {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--np-text-primary);
+}
+
+.np-chevron {
+  font-size: 18px;
+  color: var(--np-text-muted);
+  font-weight: 600;
+}
+
+.np-job-banner {
+  border-radius: var(--np-radius-md);
+  padding: 14px 16px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.np-job-banner-copy h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.np-job-banner-copy p {
+  margin: 0 0 10px;
+  font-size: 11px;
+  opacity: 0.92;
+  line-height: 1.35;
+}
+
+.np-job-cta-pill {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background-color: #fef3c7;
+  color: #1e293b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.np-job-banner-art {
+  font-size: 38px;
+  line-height: 1;
+}
+
+.np-counsellor-wrap {
+  position: relative;
+  padding-top: 6px;
+}
+
+.np-free-tag {
+  font-size: 10px;
+  font-weight: 800;
+  color: var(--np-text-muted);
+  letter-spacing: 0.5px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.np-feature-scroll {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(112px, 1fr));
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: 4px;
+}
+
+.np-feature-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.np-feature-card {
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 118px;
+}
+
+.np-feature-card h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.np-feature-card p {
+  margin: 0 0 10px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: var(--np-text-secondary);
+}
+
+.np-feature-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.np-circle-arrow {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background-color: var(--np-surface-muted);
+  color: var(--np-text-muted);
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.np-feature-emoji {
+  font-size: 20px;
+}

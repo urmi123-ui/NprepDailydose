@@ -1,0 +1,363 @@
+.np-game-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.np-game-card-panel {
+  padding: 18px;
+}
+
+.np-game-badge-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.np-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--np-radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  background-color: var(--np-surface-muted);
+  color: var(--np-text-secondary);
+  border: 1px solid var(--np-border);
+}
+
+.np-pill.is-timer {
+  font-variant-numeric: tabular-nums;
+  color: var(--np-navy);
+  background-color: var(--np-surface-tint-blue);
+  border-color: rgba(37, 99, 235, 0.25);
+}
+
+.np-pill.is-warning {
+  color: var(--np-danger);
+  background-color: var(--np-danger-bg);
+  border-color: rgba(220, 38, 38, 0.3);
+}
+
+.np-question-subject {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: var(--np-primary);
+  margin-bottom: 6px;
+}
+
+.np-question-text {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--np-text-primary);
+}
+
+.np-options-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.np-option-btn {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 14px;
+  border-radius: var(--np-radius-sm);
+  border: 1.5px solid var(--np-border);
+  background-color: var(--np-surface);
+  color: var(--np-text-primary);
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  transition: border-color 0.12s ease, background-color 0.12s ease;
+}
+
+.np-option-btn:disabled {
+  cursor: default;
+}
+
+.np-option-btn.is-selected {
+  border-color: var(--np-primary);
+  background-color: var(--np-surface-tint-blue);
+}
+
+.np-option-btn.is-correct {
+  border-color: var(--np-success);
+  background-color: var(--np-success-bg);
+  color: #14532d;
+}
+
+.np-option-btn.is-incorrect {
+  border-color: var(--np-danger);
+  background-color: var(--np-danger-bg);
+  color: #7f1d1d;
+}
+
+.np-explanation-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: var(--np-radius-sm);
+  background-color: var(--np-surface-muted);
+  border-left: 3px solid var(--np-primary);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--np-text-secondary);
+}
+
+.np-feedback-banner {
+  padding: 10px 12px;
+  border-radius: var(--np-radius-sm);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.np-feedback-banner.is-correct {
+  background-color: var(--np-success-bg);
+  color: #14532d;
+}
+
+.np-feedback-banner.is-incorrect {
+  background-color: var(--np-danger-bg);
+  color: #7f1d1d;
+}
+
+.np-feedback-banner.is-info {
+  background-color: var(--np-warning-bg);
+  color: #78350f;
+}
+
+/* Versus & Scoreboard */
+.np-versus-bar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+}
+
+.np-player-box {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.np-player-box.is-right {
+  text-align: right;
+}
+
+.np-player-label {
+  font-size: 11px;
+  color: var(--np-text-muted);
+  font-weight: 600;
+}
+
+.np-player-score {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--np-navy);
+  font-variant-numeric: tabular-nums;
+}
+
+.np-vs-badge {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--np-game-h2h);
+  background-color: var(--np-game-h2h-bg);
+  padding: 4px 8px;
+  border-radius: var(--np-radius-pill);
+}
+
+/* Double Points Power-Up */
+.np-powerup-btn {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: var(--np-radius-sm);
+  border: 1.5px dashed var(--np-game-h2h);
+  background-color: var(--np-game-h2h-bg);
+  color: var(--np-game-h2h);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.np-powerup-btn.is-active {
+  border-style: solid;
+  background-color: var(--np-game-h2h);
+  color: #ffffff;
+}
+
+.np-powerup-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  border-style: solid;
+  border-color: var(--np-border);
+  background-color: var(--np-surface-muted);
+  color: var(--np-text-muted);
+}
+
+/* Concept Detective Puzzles */
+.np-clue-item {
+  padding: 10px 12px;
+  border-radius: var(--np-radius-sm);
+  background-color: var(--np-game-cd-bg);
+  border: 1px solid rgba(13, 148, 136, 0.2);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.np-match-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.np-match-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.np-match-tile {
+  min-height: 48px;
+  padding: 8px 10px;
+  border-radius: var(--np-radius-sm);
+  border: 1.5px solid var(--np-border);
+  background: var(--np-surface);
+  font-size: 12px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.np-match-tile.is-selected {
+  border-color: var(--np-primary);
+  background-color: var(--np-surface-tint-blue);
+}
+
+.np-match-tile.is-paired {
+  border-color: var(--np-game-cd);
+  background-color: var(--np-game-cd-bg);
+}
+
+.np-segment-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 12px;
+  border-radius: var(--np-radius-sm);
+  background-color: var(--np-surface-muted);
+}
+
+.np-segment-btn {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--np-border);
+  background: var(--np-surface);
+  font-size: 13px;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+
+.np-segment-btn.is-selected {
+  border-color: var(--np-primary);
+  background-color: var(--np-surface-tint-blue);
+  font-weight: 600;
+}
+
+.np-segment-btn.is-correct {
+  border-color: var(--np-success);
+  background-color: var(--np-success-bg);
+}
+
+.np-segment-btn.is-incorrect {
+  border-color: var(--np-danger);
+  background-color: var(--np-danger-bg);
+}
+
+.np-summary-score {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--np-navy);
+  margin: 6px 0;
+}
+
+.np-actions-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.np-avatar-circle {
+  width: 54px;
+  height: 54px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+.np-avatar-circle.is-you {
+  background-color: #ede9fe;
+  border: 2px solid var(--np-primary-bright);
+}
+
+.np-avatar-circle.is-opp {
+  background-color: #e0e7ff;
+  border: 2px solid var(--np-blue);
+}
+
+.np-score-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 0 4px;
+  text-align: left;
+}
+
+.np-score-bar-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.np-bar-track {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background-color: var(--np-surface-muted);
+  overflow: hidden;
+}
+
+.np-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.3s ease;
+}
+
+.np-bar-fill.is-you {
+  background: linear-gradient(90deg, #6d28d9, #7c3aed);
+}
+
+.np-bar-fill.is-opp {
+  background-color: #cbd5e1;
+}

@@ -1,0 +1,225 @@
+/* Header */
+.np-header {
+  position: relative;
+  flex-shrink: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--np-header-height);
+  padding: 0 14px;
+  background-color: var(--np-surface);
+  border-bottom: 1px solid var(--np-border-subtle);
+}
+
+@media (max-width: 480px) {
+  .np-header {
+    min-height: calc(var(--np-header-height) + var(--np-safe-top));
+    padding-top: var(--np-safe-top);
+  }
+}
+
+.np-header-title-text {
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--np-navy);
+}
+
+.np-header-left,
+.np-header-right {
+  display: flex;
+  align-items: center;
+  min-width: 80px;
+}
+
+.np-header-right {
+  justify-content: flex-end;
+}
+
+.np-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--np-tap-min);
+  height: var(--np-tap-min);
+  margin-left: -10px;
+  border: none;
+  background: transparent;
+  color: var(--np-text-primary);
+  border-radius: var(--np-radius-pill);
+  cursor: pointer;
+}
+
+.np-pass-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--np-navy);
+}
+
+.np-pass-pill {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  letter-spacing: 0.4px;
+}
+
+.np-header-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--np-radius-pill);
+  background-color: var(--np-surface-tint-blue);
+  color: var(--np-primary);
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+}
+
+.np-player-id-chip {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--np-text-secondary);
+  background-color: var(--np-surface-muted);
+  border: 1px solid var(--np-border);
+  padding: 4px 8px;
+  border-radius: var(--np-radius-pill);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Bottom Navigation (NPrep 5-tab bar) */
+.np-bottom-nav {
+  position: relative;
+  flex-shrink: 0;
+  z-index: 20;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  min-height: calc(var(--np-bottom-nav-height) + var(--np-safe-bottom));
+  padding-bottom: var(--np-safe-bottom);
+  background-color: var(--np-surface);
+  border-top: 1px solid var(--np-border);
+}
+
+.np-bottom-tab {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: var(--np-tap-min);
+  padding: 6px 2px;
+  border: none;
+  background: transparent;
+  color: var(--np-text-muted);
+  cursor: pointer;
+}
+
+.np-bottom-tab.is-active {
+  color: var(--np-navy);
+  font-weight: 700;
+}
+
+.np-bottom-tab-indicator {
+  position: absolute;
+  top: 0;
+  width: 36px;
+  height: 3px;
+  border-radius: 0 0 4px 4px;
+  background-color: transparent;
+}
+
+.np-bottom-tab.is-active .np-bottom-tab-indicator {
+  background-color: var(--np-navy);
+}
+
+.np-bottom-tab-label {
+  font-size: 11px;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+/* Modal */
+.np-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background-color: rgba(17, 24, 39, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.np-modal-card {
+  width: 100%;
+  max-width: 340px;
+  background-color: var(--np-surface);
+  border-radius: var(--np-radius-lg);
+  padding: 20px;
+  box-shadow: var(--np-shadow-elevated);
+}
+
+.np-modal-title {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--np-text-primary);
+}
+
+.np-modal-body {
+  margin: 0 0 18px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--np-text-secondary);
+}
+
+.np-modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Error Retry Card */
+.np-error-card {
+  padding: 24px 18px;
+  text-align: center;
+}
+
+.np-error-icon {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 12px;
+  border-radius: var(--np-radius-pill);
+  background-color: var(--np-warning-bg);
+  color: var(--np-warning);
+  font-weight: 800;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.np-error-title {
+  margin: 0 0 6px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.np-error-message {
+  margin: 0 0 16px;
+  font-size: 14px;
+  color: var(--np-text-secondary);
+}
+
+.np-error-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

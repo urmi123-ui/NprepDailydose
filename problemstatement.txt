@@ -1,0 +1,113 @@
+NPREP PRODUCT ASSIGNMENT — PROBLEM STATEMENT
+=============================================
+
+1. PRODUCT & AUDIENCE CONTEXT
+-----------------------------
+NPrep is an Indian nursing exam preparation platform for BSc Nursing and GNM students preparing for government recruitment examinations, including NORCET/AIIMS, RRB, ESIC, DSSSB, and CHO.
+
+Clearing an exam such as NORCET can help a student transition from a private hospital salary of approximately ₹15,000–25,000 per month to a government Nursing Officer role earning approximately ₹55,000–75,000 per month plus pension.
+
+Current Product Context (2026):
+- Approximately 40,000 paying users out of 3,00,000+ registered users.
+- Approximately 4,000 new sign-ups every week, most of whom remain free users.
+- Primarily Tier 2 and Tier 3 city users.
+- Hindi/Hinglish-first and mobile-first audience.
+- Some users have patchy 2G/4G connectivity.
+- Main segments: graduated exam aspirants (often working long hospital shifts) and BSc/GNM college students in years 1–3.
+
+Existing NPrep Features (Already Built):
+- Question Bank, Test Series, Live and Recorded Lectures, Rapid Revision crash courses, NPrep GOLD.
+- Free Daily Mini Test, Free weekly Live Test, Three-question Daily Quiz.
+- Partially free PYQ and subject tests, limited free videos per subject, and existing leaderboard and quest features.
+
+
+2. TARGET COHORT
+----------------
+The focus is on re-engaging dormant free users:
+- Registered 7–30 days ago.
+- Used NPrep at least once.
+- Have not opened the app in the last 7 days.
+- On the free tier, with their free pass either exhausted or unused.
+
+Many of these students already pay for another preparation platform or attend offline coaching, making NPrep their secondary app. Others are still exploring, unsure which exam to target, or have not yet built a consistent preparation routine. Although NPrep offers free learning resources, many students open the app only a few times in their first week and then stop returning.
+
+
+3. USER CHALLENGES
+------------------
+- No compelling reason to open NPrep again tomorrow.
+- Existing study routines may already be centred around another platform.
+- Long hospital shifts and limited free time.
+- Students joined independently and do not know other NPrep users.
+- Generic reminders are not enough to bring them back.
+- Patchy internet and mobile-first usage make lightweight experiences essential.
+
+
+4. CORE PROBLEM STATEMENT
+-------------------------
+How might NPrep re-engage dormant free users by giving them a meaningful, low-effort reason to return each day, so that NPrep becomes a recurring part of their study routine over the next seven days and beyond?
+
+
+5. PRODUCT OBJECTIVE & SCOPE
+----------------------------
+Objective:
+- Increase repeat active usage among dormant free users.
+
+Out of Scope:
+- Paid conversions and revenue are explicitly out of scope.
+- Do not use paid-content unlocks as an engagement mechanic.
+
+
+6. PROPOSED SOLUTION: PLAY & LEARN (NPREP GAMES HUB)
+----------------------------------------------------
+Introduce a dedicated Games Hub within NPrep called "Play & Learn" to complement (not replace) existing preparation features with short, engaging learning activities:
+
+1. Fastest Finger First (Speed + Accuracy + Competition):
+   "Beat the clock. Beat your opponent." Two students receive the same question simultaneously; faster correct answers earn bonus points.
+
+2. Rapid Fire (Individual Timed Challenge + Personal Improvement):
+   "How many can you answer in five minutes?" One student answers as many questions as possible in 5 minutes and compares against their previous personal best.
+
+3. Head-to-Head Showdown (Competition + Strategy):
+   "Compete, strategise and win." Two students compete across 10 questions, each with one strategic Double Points power-up per match.
+
+4. Concept Detective (Conceptual Understanding + Puzzle Solving):
+   "Solve clues. Crack concepts." A 1–2 minute daily puzzle mode (Find the Clue, Match the Concept, Spot the Mistake, Complete the Sequence) with educational explanations.
+
+Supporting Pillars:
+- Seven-Day Engagement Journey: A structured 7-day re-engagement hypothesis (Day 1 easy entry through Day 7 weekly recap) without forcing students to play all four modes daily. Contextual, limited push notifications (with WhatsApp/Telegram only where consent and channel availability permit).
+- Anonymous Player Identity: Auto-generated anonymous player IDs (e.g., 2323mmdhdhd, 8472qx9pkl) instead of personal names or contact details, since students joined independently.
+- Level Selection & Progression (Initial Prototype Rules): On first visit, users choose their preparation level (Beginner, Intermediate, or Advanced) without assuming Beginner by default, and can switch levels anytime. Performance is tracked separately per level. After 80%+ accuracy across the last 3 completed challenges at Beginner or Intermediate, the app suggests (never forces) moving to the next level; below 50% accuracy, it suggests revisiting explanations and practising the same level. (These are initial product rules for the prototype, not validated learning benchmarks.)
+
+
+7. SUCCESS METRICS & MEASUREMENT CONTEXT
+----------------------------------------
+Existing Active-Day Definition (for comparability):
+A student is active on a day if they do any one of:
+- Watch 5+ minutes of video.
+- Attempt 3+ questions across QBank, tests, and Daily Quiz combined.
+- Fully submit the Daily Quiz.
+- Visit the Jobs section.
+
+Game-Specific Engagement Tracking:
+- Games Hub viewed, Game selected, Game started, Game completed, Questions attempted, Explanations viewed, Replay started, Distinct game-active days, and Return to the Games Hub. (A game start alone does not count as meaningful engagement.)
+
+Primary Measurement:
+- Reactivation rate among eligible dormant free users.
+- Number of distinct active days during the 7-day journey.
+- Day 1, Day 3, and Day 7 active usage.
+- Week 2 repeat activity.
+
+
+8. EXPLICIT CONSTRAINTS
+-----------------------
+Do not:
+- Focus on paid conversion, revenue, or unlocking paid content for engagement.
+- Rebuild the existing question bank, test series, or platform-wide leaderboard.
+- Require friends or pre-existing groups to play, or display personal information.
+- Add complex coins, currencies, reward economies, or unnecessary power-ups (Double Points is the only power-up).
+- Make every game a standard MCQ quiz, or force users to play all four games in a single session.
+- Make the games dependent on a real multiplayer backend.
+- Add features unrelated to the seven-day re-engagement problem.
+
+Product Principle:
+Give students a real reason to return to NPrep tomorrow—not just another reminder to study.

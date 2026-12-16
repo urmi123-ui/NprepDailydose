@@ -1,0 +1,486 @@
+.np-hub-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.np-hub-hero {
+  text-align: center;
+  padding: 2px 4px 0;
+}
+
+.np-hub-heading {
+  margin: 0 0 4px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--np-navy);
+}
+
+.np-hub-subheading {
+  margin: 0 0 12px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--np-text-secondary);
+}
+
+/* Streak Strip (inspired by Daily Quiz Battle reference) */
+.np-streak-strip {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  background: linear-gradient(135deg, #f3efff 0%, #eef3ff 100%);
+  border: 1px solid rgba(109, 40, 217, 0.16);
+  border-radius: var(--np-radius-md);
+  padding: 10px 12px;
+}
+
+.np-streak-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: left;
+}
+
+.np-streak-emoji {
+  font-size: 20px;
+}
+
+.np-streak-label {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--np-text-muted);
+}
+
+.np-streak-val {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--np-navy);
+}
+
+.np-streak-divider {
+  width: 1px;
+  height: 26px;
+  background-color: rgba(109, 40, 217, 0.16);
+}
+
+.np-section-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  color: var(--np-text-primary);
+  text-transform: capitalize;
+}
+
+/* Choose Your Level (3-column cards) */
+.np-levels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.np-level-card {
+  position: relative;
+  padding: 12px 6px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  border: 1.5px solid var(--np-border);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.np-level-card.is-selected {
+  border-color: var(--np-primary-bright);
+  background-color: var(--np-surface-tint-purple);
+}
+
+.np-level-card.is-locked {
+  opacity: 0.72;
+  background-color: var(--np-surface-muted);
+}
+
+.np-level-check {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background-color: var(--np-primary-bright);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.np-level-lock {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  font-size: 12px;
+}
+
+.np-level-icon {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+.np-level-name {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--np-text-primary);
+}
+
+.np-level-sub {
+  font-size: 10px;
+  color: var(--np-text-muted);
+  margin-top: 2px;
+}
+
+.np-lock-toast {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: var(--np-radius-sm);
+  background-color: var(--np-warning-bg);
+  color: #78350f;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* First-Visit Level Picker */
+.np-first-level-card {
+  padding: 20px 16px;
+  text-align: center;
+}
+
+.np-first-level-badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--np-primary-bright);
+  background: var(--np-surface-tint-purple);
+  padding: 4px 10px;
+  border-radius: var(--np-radius-pill);
+  margin-bottom: 10px;
+}
+
+.np-first-level-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.np-first-level-option {
+  width: 100%;
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  border: 1.5px solid var(--np-border);
+}
+
+.np-first-level-option:hover {
+  border-color: var(--np-primary-bright);
+  background-color: var(--np-surface-tint-purple);
+}
+
+.np-first-level-icon {
+  font-size: 26px;
+}
+
+/* Level Progression Suggestion Banner */
+.np-suggestion-banner {
+  margin-top: 10px;
+  padding: 12px;
+  border-left: 4px solid var(--np-primary-bright);
+}
+
+.np-suggestion-banner.is-upgrade {
+  background-color: var(--np-surface-tint-purple);
+}
+
+.np-suggestion-banner.is-practice {
+  border-left-color: var(--np-warning);
+  background-color: var(--np-warning-bg);
+}
+
+.np-suggestion-text {
+  margin: 0 0 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 600;
+  color: var(--np-text-primary);
+}
+
+.np-suggestion-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Interrupted Session Banner */
+.np-resume-banner {
+  padding: 12px;
+  background-color: var(--np-warning-bg);
+  border-color: rgba(217, 119, 6, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.np-resume-title {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.np-resume-sub {
+  font-size: 12px;
+  color: var(--np-text-secondary);
+}
+
+.np-resume-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* 4 Games 2-Column Grid */
+.np-games-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.np-games-hint {
+  font-size: 11px;
+  color: var(--np-text-muted);
+}
+
+.np-games-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.np-games-grid-single {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+.np-game-card {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-top: 3px solid var(--np-primary-bright);
+}
+
+.np-game-card.is-fff {
+  border-top-color: var(--np-game-fff);
+  background: linear-gradient(180deg, var(--np-game-fff-bg) 0%, #ffffff 45%);
+}
+
+.np-game-card.is-rf {
+  border-top-color: var(--np-game-rf);
+  background: linear-gradient(180deg, var(--np-game-rf-bg) 0%, #ffffff 45%);
+}
+
+.np-game-card.is-h2h {
+  border-top-color: var(--np-game-h2h);
+  background: linear-gradient(180deg, var(--np-game-h2h-bg) 0%, #ffffff 45%);
+}
+
+.np-game-card.is-cd {
+  border-top-color: var(--np-game-cd);
+  background: linear-gradient(180deg, var(--np-game-cd-bg) 0%, #ffffff 45%);
+}
+
+.np-game-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.np-game-emoji {
+  font-size: 22px;
+}
+
+.np-game-duration {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: var(--np-radius-pill);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--np-border);
+  color: var(--np-text-secondary);
+}
+
+.np-game-title {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--np-text-primary);
+  line-height: 1.25;
+}
+
+.np-game-tagline {
+  margin: 0 0 10px;
+  font-size: 11px;
+  line-height: 1.35;
+  color: var(--np-text-secondary);
+}
+
+.np-game-cta {
+  width: 100%;
+  min-height: 38px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+/* 7-Day Journey Card */
+.np-journey-card {
+  padding: 12px 14px;
+  background: linear-gradient(135deg, #eef3ff 0%, #ffffff 100%);
+  border-color: rgba(37, 99, 235, 0.18);
+}
+
+.np-journey-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.np-journey-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--np-blue);
+  background: rgba(37, 99, 235, 0.12);
+  padding: 3px 9px;
+  border-radius: var(--np-radius-pill);
+}
+
+.np-journey-notif-btn {
+  border: 1px solid var(--np-border);
+  background: var(--np-surface);
+  color: var(--np-text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--np-radius-pill);
+  cursor: pointer;
+}
+
+.np-journey-title {
+  margin: 0 0 3px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--np-navy);
+}
+
+.np-journey-nudge {
+  margin: 0 0 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--np-text-secondary);
+}
+
+.np-journey-actions {
+  margin-bottom: 10px;
+}
+
+.np-journey-cta {
+  width: 100%;
+  min-height: 40px;
+  font-size: 13px;
+}
+
+.np-journey-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.np-day-pill {
+  min-height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--np-border);
+  background: var(--np-surface);
+  color: var(--np-text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.np-day-pill.is-active {
+  background: var(--np-navy);
+  color: #ffffff;
+  border-color: var(--np-navy);
+}
+
+/* Performance Snapshot */
+.np-snapshot-card {
+  padding: 12px 14px;
+}
+
+.np-snapshot-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.np-snapshot-days {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--np-primary-bright);
+}
+
+.np-snapshot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.np-stat-box {
+  padding: 8px 10px;
+  border-radius: var(--np-radius-sm);
+  background-color: var(--np-surface-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.np-stat-label {
+  font-size: 10px;
+  color: var(--np-text-muted);
+}
+
+.np-stat-value {
+  font-size: 14px;
+  color: var(--np-text-primary);
+}
+
+.np-recent-row {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--np-border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--np-text-secondary);
+}
+
+.np-recent-score {
+  font-weight: 700;
+  color: var(--np-navy);
+}
