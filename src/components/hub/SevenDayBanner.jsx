@@ -74,29 +74,9 @@ export function getJourneyConfig(day) {
 export function SevenDayBanner({
   journeyDay,
   onSelectDay,
-  onLaunchRecommended,
 }) {
-  const current = getJourneyConfig(journeyDay);
-
   return (
     <section className="np-card np-journey-card" aria-label="Seven-Day Engagement Journey">
-      <div className="np-journey-top">
-        <span className="np-journey-badge">Day {current.day} of 7</span>
-      </div>
-
-      <h2 className="np-journey-title">{current.title}</h2>
-      <p className="np-journey-nudge">{current.nudge}</p>
-
-      <div className="np-journey-actions">
-        <button
-          type="button"
-          className="np-btn np-btn-primary np-journey-cta"
-          onClick={() => onLaunchRecommended(current.recommendedGame)}
-        >
-          {current.recommendedLabel}
-        </button>
-      </div>
-
       <div className="np-journey-days" role="group" aria-label="Preview 7-day journey">
         {JOURNEY_DAYS.map((item) => (
           <button
