@@ -75,7 +75,6 @@ export function SevenDayBanner({
   journeyDay,
   onSelectDay,
   onLaunchRecommended,
-  onPreviewNotification,
 }) {
   const current = getJourneyConfig(journeyDay);
 
@@ -83,13 +82,6 @@ export function SevenDayBanner({
     <section className="np-card np-journey-card" aria-label="Seven-Day Engagement Journey">
       <div className="np-journey-top">
         <span className="np-journey-badge">Day {current.day} of 7</span>
-        <button
-          type="button"
-          className="np-journey-notif-btn"
-          onClick={() => onPreviewNotification(current)}
-        >
-          Push Preview
-        </button>
       </div>
 
       <h2 className="np-journey-title">{current.title}</h2>

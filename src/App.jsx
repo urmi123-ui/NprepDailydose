@@ -2,7 +2,6 @@ import React, { useEffect, useState, useCallback } from 'react';
 import { Header } from './components/common/Header';
 import { BottomNav } from './components/common/BottomNav';
 import { ConfirmExitModal } from './components/common/ConfirmExitModal';
-import { NotificationPreview } from './components/common/NotificationPreview';
 import { OfflineBanner } from './components/common/OfflineBanner';
 import { NprepHome } from './components/home/NprepHome';
 import { GamesHub } from './components/hub/GamesHub';
@@ -44,7 +43,6 @@ export function App() {
   const [levelPerformance, setLevelPerformance] = useState(() => getLevelPerformance());
   const [resumePayload, setResumePayload] = useState(null);
   const [showExitModal, setShowExitModal] = useState(false);
-  const [notifPreviewItem, setNotifPreviewItem] = useState(null);
 
   const [browserOffline, setBrowserOffline] = useState(
     () => typeof navigator !== 'undefined' && navigator.onLine === false
@@ -245,7 +243,6 @@ export function App() {
               onResumeInterrupted={handleResumeInterrupted}
               onDiscardInterrupted={handleDiscardInterrupted}
               onSelectGame={handleSelectGame}
-              onPreviewNotification={setNotifPreviewItem}
             />
           ) : activeTab === 'home' ? (
             <NprepHome
@@ -280,13 +277,6 @@ export function App() {
           gameName={activeGame ? GAME_TITLES[activeGame] : ''}
           onStay={() => setShowExitModal(false)}
           onConfirmExit={handleExitToHubDirect}
-        />
-
-        <NotificationPreview
-          open={Boolean(notifPreviewItem)}
-          journeyItem={notifPreviewItem}
-          onClose={() => setNotifPreviewItem(null)}
-          onOpenGame={handleSelectGame}
         />
       </div>
     </div>
