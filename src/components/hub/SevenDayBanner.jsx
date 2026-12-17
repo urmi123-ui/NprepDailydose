@@ -71,10 +71,22 @@ export function getJourneyConfig(day) {
   return JOURNEY_DAYS.find((item) => item.day === day) || JOURNEY_DAYS[0];
 }
 
+const DAY_SUMMARIES = {
+  1: 'Day 1: 1 game played • Quick 2-min start',
+  2: 'Day 2: Rapid Fire sprint • 70% accuracy',
+  3: 'Day 3: No game yet — 1 min is enough whenever you’re free',
+  4: 'Day 4: Fastest Finger First • 80% accuracy',
+  5: 'Day 5: Head-to-Head Showdown • 1 Double Points win',
+  6: 'Day 6: Rest day — pick up anytime after your shift',
+  7: 'Day 7: 4 active days this week • Keep the habit going',
+};
+
 export function SevenDayBanner({
   journeyDay,
   onSelectDay,
 }) {
+  const summaryLine = DAY_SUMMARIES[journeyDay] || DAY_SUMMARIES[1];
+
   return (
     <section className="np-card np-journey-card" aria-label="Seven-Day Engagement Journey">
       <div className="np-journey-days" role="group" aria-label="Preview 7-day journey">
@@ -90,6 +102,17 @@ export function SevenDayBanner({
           </button>
         ))}
       </div>
+      <p
+        style={{
+          margin: '8px 0 0',
+          fontSize: '12px',
+          lineHeight: 1.35,
+          color: 'var(--np-text-secondary)',
+          textAlign: 'center',
+        }}
+      >
+        {summaryLine}
+      </p>
     </section>
   );
 }
